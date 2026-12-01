@@ -1,5 +1,3 @@
-package tutorial6;
-
 /*
  	AREESA NABEELA BINTI BAMBANG SETIAWAN
  	A223381
